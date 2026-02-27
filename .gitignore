@@ -1,0 +1,17 @@
+.venv/
+models/
+logs/
+data/
+sessions/
+recordings/
+debug_features/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+*.avi
+*.npz
+*.png
+*.zip
+.env

@@ -1,0 +1,10 @@
+numpy
+opencv-python
+torch
+gymnasium
+stable-baselines3
+sb3-contrib
+mss
+pynput
+tensorboard
+pyobjc-framework-Quartz; sys_platform == "darwin"
